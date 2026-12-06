@@ -222,14 +222,14 @@
 
             <div class="view-controls">
               <div class="view-switch" role="group" aria-label="Layout view">
-                <button type="button" class="view-btn" data-view="list" aria-pressed="true" aria-label="Editorial list view" title="Editorial list view">
+                <button type="button" class="view-btn" data-view="list" aria-pressed="false" aria-label="Editorial list view" title="Editorial list view">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                     <rect x="1" y="2" width="14" height="5" rx="1"></rect>
                     <rect x="1" y="9" width="14" height="5" rx="1"></rect>
                   </svg>
                   <span>List</span>
                 </button>
-                <button type="button" class="view-btn" data-view="grid" aria-pressed="false" aria-label="Compact grid view" title="Compact grid view">
+                <button type="button" class="view-btn" data-view="grid" aria-pressed="true" aria-label="Compact grid view" title="Compact grid view">
                   <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
                     <rect x="1" y="1" width="6" height="6" rx="1"></rect>
                     <rect x="9" y="1" width="6" height="6" rx="1"></rect>
@@ -247,7 +247,7 @@
           <p id="results" role="status" aria-live="polite">Loading activities…</p>
         </div>
 
-        <div id="posts" class="posts-list"></div>
+        <div id="posts" class="posts-grid"></div>
 
         <div class="load-area">
           <button type="button" class="button" id="load-more" hidden>Show more activities ↓</button>

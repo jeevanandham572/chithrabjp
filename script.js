@@ -29,7 +29,7 @@
 
   let year = 'all';
   let query = '';
-  let viewMode = 'list';
+  let viewMode = 'grid';
   let matches = [];
   let shown = 0;
   let viewerImages = [];
