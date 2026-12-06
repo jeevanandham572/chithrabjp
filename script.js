@@ -29,7 +29,6 @@
 
   let year = 'all';
   let query = '';
-  let sortDesc = true;
   let viewMode = 'list';
   let matches = [];
   let shown = 0;
@@ -230,7 +229,7 @@
         const haystack = `${p.caption || ''} ${p.caption_tamil || ''} ${p.date}`.toLowerCase();
         return haystack.includes(query);
       })
-      .sort((a, b) => (sortDesc ? sortKey(b).localeCompare(sortKey(a)) : sortKey(a).localeCompare(sortKey(b))));
+      .sort((a, b) => sortKey(b).localeCompare(sortKey(a)));
 
     shown = 0;
     $('#posts').replaceChildren();
@@ -281,15 +280,6 @@
     syncSearchClear();
     filter();
     searchInput.focus();
-  });
-
-  // Sort toggle
-  const sortToggle = $('#sort-toggle');
-  sortToggle.addEventListener('click', () => {
-    sortDesc = !sortDesc;
-    sortToggle.setAttribute('aria-pressed', String(!sortDesc));
-    $('#sort-label').textContent = sortDesc ? 'Newest first' : 'Oldest first';
-    filter();
   });
 
   // View mode toggle (List / Grid)
