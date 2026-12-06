@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "",
+  "main": "posts_data.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeevanandham572/chithrabjp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jeevanandham572/chithrabjp/issues"
+  },
+  "homepage": "https://github.com/jeevanandham572/chithrabjp#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
